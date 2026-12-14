@@ -13,7 +13,7 @@ Analista de Dados em Campo Grande/MS, Brasil, com mais de 15 anos de experiênci
 - Especialização em Big Data e Ciência de Dados — 720h
 - Especialização em Segurança da Informação — 700h
 - Especialização em Cybercrime e Cybersecurity — 720h
-- MBA em Inteligência Artificial e pós-graduação em Machine Learning e IA (em conclusão)
+- MBA em Inteligência Artificial e pós-graduação em Machine Learning e IA (concluídos em dez/2026)
 - Licenciatura em Matemática (em andamento)
 - Executivo de Dados e IA — ENAP, 260h
 
